@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=Aspiring+Data+Analyst+in+Bangalore;B.Tech+CSE+%C2%B7+Jaypee+University+%C2%B7+2026;Python%2C+SQL%2C+Power+BI%2C+and+live+dashboards;Agents%2C+classifiers%2C+and+reply+checks+you+can+click" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=Aspiring+Data+Analyst;B.Tech+CSE+%C2%B7+Jaypee+University+%C2%B7+2026;Python%2C+SQL%2C+Power+BI%2C+and+live+dashboards;Agents%2C+classifiers%2C+and+reply+checks+you+can+click" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 
 ### About me
 
-I am a 2026 Computer Science graduate from Jaypee University of Engineering and Technology, based in Bangalore. I clean a dataset, find the story in the numbers, and ship it as a dashboard or a page you can click. The retail, HR, support, and model sets on these pages are synthetic practice data.
+I am a 2026 Computer Science graduate from Jaypee University of Engineering and Technology. I clean a dataset, find the story in the numbers, and ship it as a dashboard or a page you can click. The retail, HR, support, and model sets on these pages are synthetic practice data.
 
 - Open to a **Data Analyst** role. Python (pandas, NumPy), SQL, Power BI, Tableau, Excel, and scikit-learn
 - **Full Stack Developer Intern at Proxenix**, 1 June 2025 to 31 July 2025: traced front-end and API defects through to a fix, and worked in Git and code review
