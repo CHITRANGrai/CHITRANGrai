@@ -100,10 +100,22 @@ I am a 2026 Computer Science graduate from Jaypee University of Engineering and 
       <p><a href="https://github.com/CHITRANGrai/answer-eval-desk">Code</a> · <a href="https://answer-eval-desk.vercel.app">Live demo</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🏥 <a href="https://github.com/CHITRANGrai/visual-healthcare">Visual Healthcare</a></h4>
+      <p>A patient dashboard for booking appointments, keeping a health diary, and finding hospitals, clinics, and pharmacies near an Indian PIN code.</p>
+      <ul>
+        <li>Open as Guest to use the dashboard in the browser. Sign in to save appointments and diary entries.</li>
+        <li>Find Care looks up OpenStreetMap places for a six-digit PIN code.</li>
+      </ul>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Supabase</code></p>
+      <p><a href="https://github.com/CHITRANGrai/visual-healthcare">Code</a> · <a href="https://health-care-sooty-tau.vercel.app">Live demo</a></p>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
-  More live work, including healthcare, banking, and support desks, is on the <a href="https://chitrang-portfolio.vercel.app/">portfolio</a>.
+  More live work, including banking and support desks, is on the <a href="https://chitrang-portfolio.vercel.app/">portfolio</a>.
 </p>
 
 ---
