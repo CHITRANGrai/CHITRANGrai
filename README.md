@@ -35,6 +35,28 @@ I am a 2026 Computer Science graduate from Jaypee University of Engineering and 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🛍️ <a href="https://github.com/CHITRANGrai/customer-behavior-analytics">Customer Shopping Behavior</a></h4>
+      <p>Retail extract of 3,900 purchases. I cleaned the file in Python, loaded it into MySQL, ran the SQL questions, and built a Power BI dashboard on the same table.</p>
+      <ul>
+        <li>Revenue is $233,081. Clothing and Accessories produce $178,464</li>
+        <li>Subscription status does not raise the $59.76 average basket. 3,116 customers are already loyal</li>
+      </ul>
+      <p><code>Python</code> <code>pandas</code> <code>MySQL</code> <code>SQL</code> <code>Power BI</code></p>
+      <p><a href="https://github.com/CHITRANGrai/customer-behavior-analytics">Code</a> · <a href="https://gamma.app/docs/Customer-Shopping-Behavior-Analysis-p9psjvolo5milih">Presentation</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎁 <a href="https://github.com/CHITRANGrai/ikea-gifting-rfm-analytics">IKEA Gifting RFM Analytics</a></h4>
+      <p>Customer analytics for a fictional gifting brand. I cleaned 1,067,371 messy transactions in SQL, scored 5,881 customers with RFM in Python, and built a three-page Power BI dashboard.</p>
+      <ul>
+        <li>$17.4M revenue, 50.86% churn, average customer value 2,954</li>
+        <li>Champions are 22% of customers and 68% of revenue</li>
+      </ul>
+      <p><code>SQL Server</code> <code>Python</code> <code>pandas</code> <code>Power BI</code></p>
+      <p><a href="https://github.com/CHITRANGrai/ikea-gifting-rfm-analytics">Code</a> · <a href="https://gamma.app/docs/IKEA-Gifting-sm83x7a40xfyrvy">Presentation</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🛒 <a href="https://github.com/CHITRANGrai/E-Commerce-Sales-Analysis">E-Commerce Sales Analysis</a></h4>
       <p>Retail case study on order revenue, categories, regions, and repeat purchase. Click through the live view, or refresh the Power BI file on the same rows.</p>
       <ul>
