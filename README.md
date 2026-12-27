@@ -36,20 +36,20 @@ I am a 2026 Computer Science graduate from Jaypee University of Engineering and 
   <tr>
     <td width="50%" valign="top">
       <h4>🛍️ <a href="https://github.com/CHITRANGrai/customer-behavior-analytics">Customer Shopping Behavior</a></h4>
-      <p>Retail extract of 3,900 purchases. I cleaned the file in Python, loaded it into MySQL, ran the SQL questions, and built a Power BI dashboard on the same table.</p>
+      <p>The problem was that a raw retail extract did not show where revenue comes from. I solved that by turning 3,900 messy purchases into a decision-ready view of category revenue, subscription spend, and loyal customers.</p>
       <ul>
-        <li>Revenue is $233,081. Clothing and Accessories produce $178,464</li>
-        <li>Subscription status does not raise the $59.76 average basket. 3,116 customers are already loyal</li>
+        <li>I cleaned the file in Python and pandas, loaded it into MySQL, and answered the business questions in SQL</li>
+        <li>I built a Power BI dashboard so the team can filter category, age group, subscription, and shipping</li>
       </ul>
       <p><code>Python</code> <code>pandas</code> <code>MySQL</code> <code>SQL</code> <code>Power BI</code></p>
       <p><a href="https://github.com/CHITRANGrai/customer-behavior-analytics">Code</a> · <a href="https://gamma.app/docs/Customer-Shopping-Behavior-Analysis-p9psjvolo5milih">Presentation</a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🎁 <a href="https://github.com/CHITRANGrai/ikea-gifting-rfm-analytics">IKEA Gifting RFM Analytics</a></h4>
-      <p>Customer analytics for a fictional gifting brand. I cleaned 1,067,371 messy transactions in SQL, scored 5,881 customers with RFM in Python, and built a three-page Power BI dashboard.</p>
+      <p>The problem was that leadership had no structured view of customer value, so retention was reactive. I solved that by identifying valuable customers, flagging churn, and recommending an action for each segment.</p>
       <ul>
-        <li>$17.4M revenue, 50.86% churn, average customer value 2,954</li>
-        <li>Champions are 22% of customers and 68% of revenue</li>
+        <li>I cleaned 1,067,371 messy transactions in SQL Server, then scored 5,881 customers with RFM in Python</li>
+        <li>I built a three-page Power BI dashboard. Champions are 22% of customers and 68% of revenue, and churn is 50.86%</li>
       </ul>
       <p><code>SQL Server</code> <code>Python</code> <code>pandas</code> <code>Power BI</code></p>
       <p><a href="https://github.com/CHITRANGrai/ikea-gifting-rfm-analytics">Code</a> · <a href="https://gamma.app/docs/IKEA-Gifting-sm83x7a40xfyrvy">Presentation</a></p>
